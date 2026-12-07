@@ -1,0 +1,12 @@
+# Dependencias tentativas, se ajustan durante el desarrollo
+pandas
+numpy
+matplotlib
+scikit-learn
+sentence-transformers
+chromadb
+rank-bm25
+langchain
+langchain-community
+langchain-ollama
+ollama

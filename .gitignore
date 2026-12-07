@@ -1,0 +1,23 @@
+# Dataset y salidas (no se suben)
+data/
+outputs/
+fuentes_de_informacion/
+*.zip
+
+# Bases generadas
+chroma_db/
+*.sqlite
+*.db
+
+# Modelos locales
+*.gguf
+models/
+
+# Entornos y credenciales
+.venv*/
+venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
