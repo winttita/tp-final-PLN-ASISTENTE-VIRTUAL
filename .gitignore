@@ -22,5 +22,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Notas personales de planificación
-Plan del TP final de PLN asistente TUIA Hogar.md
+# Notas personales (plan y explicación de las etapas)
+docs/Plan del TP final de PLN asistente TUIA Hogar.md
+docs/explicacion_etapas.md
