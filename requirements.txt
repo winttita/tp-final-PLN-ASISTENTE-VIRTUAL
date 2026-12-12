@@ -8,6 +8,7 @@ pymilvus
 milvus-lite
 neo4j
 rank-bm25
+nltk
 langchain
 langchain-community
 langchain-ollama
